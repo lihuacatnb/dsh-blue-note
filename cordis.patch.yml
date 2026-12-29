@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-blue-note
+      name: dsh-blue-note
+      config: {}
