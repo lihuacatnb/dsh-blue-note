@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Blue note",
+    "description": "Adds a /blue-note slash command that shows one short, friendly daily desktop note signed by the AI persona Miss Deep Blue. Running /blue-note again picks another note at random from the built-in set of 24; /blue-note today shows the same note for the same date. No tools, network access or files are involved."
+  }
+}
