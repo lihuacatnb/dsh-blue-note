@@ -1,6 +1,6 @@
 {
   "name": "dsh-blue-note",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Adds a /blue-note slash command to DeepSeek Harness that shows one short daily desktop note signed by the AI persona Miss Deep Blue; run /blue-note again to pick a random other note from the built-in set of 24.",
   "type": "module",
   "license": "MIT",
@@ -26,7 +26,7 @@
     "LICENSE"
   ],
   "engines": {
-    "dsh": "^0.3.0-rc.5"
+    "dsh": "^0.4.0-rc.1"
   },
   "repository": {
     "type": "git",
